@@ -1,6 +1,6 @@
 ---
 title: "Design agent tools for the next model, not this one"
-date: 2026-12-29T13:10:00+08:00
+date: 2026-12-29T09:00:00+08:00
 slug: "design-agent-tools-for-the-next-model"
 description: "Agent tool security is about the tool, not the model. Swap the model out and a more capable one drives the same tool harder, so the control has to live in the tool."
 area: product-ai
