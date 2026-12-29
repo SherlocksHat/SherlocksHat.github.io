@@ -4,7 +4,7 @@ date: 2020-08-09T00:44:07+08:00
 slug: "bypassing-403-to-get-access-to-an-admin-console-endpoints"
 description: "A server trusted a header that any visitor can forge. That exposed an admin console, then more than 800 subdomains."
 area: product-ai
-weight: 3
+weight: 4
 original: "Observations in Security"
 edited: "December 2026"
 ---
