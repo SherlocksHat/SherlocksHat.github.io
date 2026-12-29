@@ -1,0 +1,21 @@
+{{ define "hero" }}
+<div class="hero">
+<img src="{{ "images/michael-hyndman.jpg" | relURL }}" alt="Michael Hyndman" width="600" height="600">
+<div>
+<h1>{{ site.Title }}</h1>
+<p class="role">{{ site.Params.role }}</p>
+<div class="about">{{ .Content }}</div>
+</div>
+</div>
+{{ end }}
+{{ define "main" }}
+<div class="areas">
+{{ range $a := site.Params.areas }}
+<section>
+<h2>{{ $a.title }}</h2>
+<p class="lead">{{ $a.intro }}</p>
+<ul>{{ range (where (where site.RegularPages "Section" "posts") "Params.area" $a.key).ByWeight }}{{ partial "post.html" . }}{{ end }}</ul>
+</section>
+{{ end }}
+</div>
+{{ end }}

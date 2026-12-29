@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}{{ site.Title }}, {{ site.Params.role }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:url" content="{{ .Permalink }}">
+{{ with site.Home.OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }}">{{ end }}
+{{ $css := resources.Get "css/main.css" }}<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site{{ if .IsHome }} home{{ end }}">
+<div class="bar">
+<a class="name" href="{{ "" | relURL }}">Michael Hyndman</a>{{ if not .IsHome }}<span class="tag">{{ site.Params.role }}</span>{{ end }}
+<nav aria-label="Main"><a href="{{ "about/" | relURL }}">About</a><a href="{{ site.Params.linkedin }}">LinkedIn</a></nav>
+</div>
+{{ block "hero" . }}{{ end }}
+</header>
+<main id="main">{{ block "main" . }}{{ end }}</main>
+<footer><p>This is my personal blog. The views here are my own and don't represent any employer, past or present.</p><a href="{{ "index.xml" | relURL }}">RSS feed</a></footer>
+</body>
+</html>

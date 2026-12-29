@@ -1,0 +1,30 @@
+baseURL = "https://example.github.io/"
+title = "Michael Hyndman"
+locale = "en-au"
+timeZone = "Australia/Perth"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+# Post addresses: /2024/04/25/post-name/
+[permalinks.page]
+posts = "/:year/:month/:day/:slug/"
+
+[params]
+description = "Michael Hyndman is a product and AI security leader. He writes about secure-by-design products, AI security and building security teams that scale."
+role = "Product and AI security leader"
+linkedin = "https://www.linkedin.com/in/michaelhyndman/"
+
+# The two columns on the homepage.
+[[params.areas]]
+key = "product-ai"
+title = "Product and AI security"
+intro = "Securing AI, products and the software supply chain by design, with research into how they fail."
+[[params.areas]]
+key = "leadership"
+title = "Security leadership"
+intro = "Building teams, operating models and trust, so security enables growth."
+
+[markup.goldmark.renderer]
+unsafe = false
+[markup.goldmark.extensions]
+typographer = false
