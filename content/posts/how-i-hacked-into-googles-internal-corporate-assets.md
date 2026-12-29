@@ -4,7 +4,7 @@ date: 2024-04-25T20:20:33+08:00
 slug: "how-i-hacked-into-googles-internal-corporate-assets"
 description: "Dependency confusion let me run commands on over a thousand in-scope machines, using scanners I wrote with help from generative AI. Compliance audits rarely cover this risk."
 area: product-ai
-weight: 2
+weight: 1
 original: "Observations in Security"
 edited: "December 2026"
 ---

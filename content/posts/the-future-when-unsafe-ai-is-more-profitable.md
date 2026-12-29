@@ -4,7 +4,7 @@ date: 2023-09-05T14:00:57+08:00
 slug: "the-future-when-unsafe-ai-is-more-profitable"
 description: "Social media showed what happens when the unsafe option pays better. What security leaders should ask of vendors, boards and AI teams."
 area: product-ai
-weight: 3
+weight: 2
 original: "Observations in Security"
 ---
 For more than 15 years, tech leaders from around the globe have been lobbying governments to not regulate the technology industry. Over the last 12 months, this sentiment has been virtually reversed with tech leaders pleading governments to regulate Artificial Intelligence (AI). It’s one indication that if we’re going to do AI as a human race, we need to get it right and if we don’t get it right, the consequence will be disastrous.
